@@ -55,9 +55,9 @@ class _BroadcastFederationChoiceScreenState()
 
     final query = _searchQuery.trim().toLowerCase();
     final federations = [
-      for (final MapEntry(key: code, value: name) in federationIdToName.entries)
+      for (final MapEntry(key: code, value: [name, _]) in federationIdToName.entries)
         if (query.isEmpty ||
-            name.toLowerCase().contains(query) ||
+            name!.toLowerCase().contains(query) ||
             code.toLowerCase().contains(query))
           FederationId.fromCode(code),
     ];
@@ -116,7 +116,7 @@ class _BroadcastFederationChoiceScreenState()
                   dimension: leadingSize,
                   child: Center(child: Image.asset(federation.flagAsset, width: 24)),
                 ),
-                title: Text(federation.name),
+                title: Text(federation.i18nName(context.l10n)),
                 subtitle: Text(federation.value),
                 trailing: federation == currentFederation ? const Icon(Icons.check) : null,
                 onTap: () => _choose(federation),

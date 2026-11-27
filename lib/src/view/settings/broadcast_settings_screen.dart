@@ -36,7 +36,7 @@ class const BroadcastSettingsScreen({super.key}) extends ConsumerWidget {
                     ? Image.asset(favoriteFederation.flagAsset, height: 16)
                     : const Icon(Icons.public),
                 settingsLabel: const Text('Favorite federation'),
-                settingsValue: favoriteFederation?.name ?? context.l10n.none,
+                settingsValue: favoriteFederation?.i18nName(context.l10n) ?? context.l10n.none,
                 onTap: () {
                   Navigator.of(context).push(BroadcastFederationChoiceScreen.buildRoute());
                 },

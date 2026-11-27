@@ -329,7 +329,7 @@ class const _OverallStatPlayer({
                                 const SizedBox(width: 5),
                                 Flexible(
                                   child: Text(
-                                    federation.name,
+                                    federation.i18nName(context.l10n),
                                     style: Theme.of(context).textTheme.bodyLarge
                                         ?.copyWith(height: 1.2),
                                     maxLines: 3,

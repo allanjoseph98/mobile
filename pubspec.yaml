@@ -42,7 +42,7 @@ dependencies:
   flutter_local_notifications: ^23.0.3
   flutter_localizations:
     sdk: flutter
-  flutter_markdown_plus: 
+  flutter_markdown_plus:
     git:
       url: https://github.com/HaonRekcef/flutter_markdown_plus.git
       ref: 74dd63f3dc91bcf919a612a1816ca82df248472e
@@ -57,6 +57,7 @@ dependencies:
   http: ^1.6.0
   image_picker: ^1.2.4
   intl: ^0.20.3
+  intl4x: ^1.0.1
   jni: ^1.2.1
   json_annotation: ^4.12.0
   l10n_esperanto: ^3.0.0
